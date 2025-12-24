@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Tahoma:wght@400;700&display=swap');
+
+:root {
+  --xp-blue: #0058e6;
+  --xp-blue-dark: #0046b5;
+  --xp-start-green: #3c8c3c;
+  --xp-start-green-dark: #2d6b2d;
+  --xp-taskbar: linear-gradient(180deg, #3168d5 0%, #4993e6 3%, #2157d7 6%, #2663e0 10%, #1941a5 90%, #1941a5 100%);
+  --xp-window-title: linear-gradient(180deg, #0058e6 0%, #3c8cf8 8%, #0055ea 40%, #0055ea 88%, #005bf7 93%, #0058e6 95%, #003dd4 100%);
+  --xp-window-border: #0055ea;
+  --xp-button-face: #ece9d8;
+  --xp-desktop: #3a6ea5;
+}
+
+* {
+  font-family: 'Tahoma', 'Segoe UI', sans-serif;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  user-select: none;
+}
